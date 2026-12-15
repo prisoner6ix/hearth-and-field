@@ -6,7 +6,7 @@
 
 Open the [grade directory](Reading-Practice.md) to browse the skill groups and sample lessons on GitHub. To try the interactive parent edition, download the HTML file and open it in a browser. It works offline and keeps practice checks in the current browser when storage is available. Give children the printed worksheets. The parent edition includes answers.
 
-The reading update is available here ahead of deployment to the schoolhouse.
+**Version 114 is live.** In the parent view, open [Practice Corner](https://hearth-field-family-schoolhouse.humblegnome8.chatgpt.site/#practice-corner), choose **Reading & Comprehension** and select a grade. To try a lesson, choose Grade 4 and search for “Make an inference from two clues.”
 
 ## Restore the current source
 
