@@ -4,3 +4,4 @@ ed79af4670e18f4488beecd9f755dae99d9826a9affbad546728f3d2342c68a0  Hearth-Field-v
 ac6e8848393eb635e2fed6b3e83ae4d722f40b58271b46a1807b9fe884be7f00  Hearth-Field-Reading-Practice.html
 b724938efd2b39b5196fb5a7f758556dc3bfeb2e68d3bb8fcf9fb15f81181864  Hearth-Field-Reading-Update.zip
 eb2c15f001d5dba529d2d3389ba01a3b145158c1d2824b587a7b7718f7762e17  Reading-Practice.md
+4401d3c6bae95b86e78177233f2213ce21db3c8540ea4c52ee078e7b7489afb0  K-8-v0.19.0.zip
